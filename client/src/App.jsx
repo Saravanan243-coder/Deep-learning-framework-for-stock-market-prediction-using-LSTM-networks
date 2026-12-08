@@ -143,7 +143,7 @@ function App() {
             <div className="flex items-center justify-between mb-8">
               <div>
                 <h2 className="text-xl font-semibold mb-1">{symbol} Analytics</h2>
-                <p className="text-muted text-sm">Historical price vs. Machine Learning Forecast</p>
+                <p className="text-muted text-sm">Historical price vs. linear regression baseline</p>
               </div>
               <div className="flex bg-white/5 p-1 rounded-xl">
                 {['1H', '1D', '1W', '1M', '1Y'].map(t => (
