@@ -1,6 +1,6 @@
-# Real-Time Stock Market Prediction System
+# Stock Forecast Dashboard
 
-This project is a full-stack web application that fetches real-time stock data, analyzes trends using Machine Learning, and displays insights through a premium dashboard.
+This project is a full-stack web application that fetches real-time stock data, analyzes trends using Machine Learning, and displays insights through an interactive React dashboard.
 
 ## 🚀 Tech Stack
 
